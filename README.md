@@ -300,3 +300,5 @@ Actions の画面で：
 - 確認用の画面：`npm run dev`
 - ページの組み立て：`npm run build`（`.cache/site/` に作る）
 - Node.js 24 以上の標準機能だけで動きます（`npm install` は要りません）
+#   x o s s - n e w s - 2 0 2 6  
+ 
