@@ -1,5 +1,5 @@
 ---
-status: 未確認
+status: 確認済み
 出典URL: https://prtimes.jp/main/html/rd/p/000000081.000035920.html
 発表日: 2026-11-18
 発表した組織: 株式会社STRACT
